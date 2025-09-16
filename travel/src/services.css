@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+.services {
+    background: linear-gradient(135deg, #9beaa3 0%, #96e397 100%);
+    padding: 4rem 2rem;
+    text-align: center;
+    margin-top: 250px;
+}
+
+.ourServices {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 3rem;
+    position: relative;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.ourServices::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(to right, #3498db, #2ecc71);
+}
+
+.allServisesCard {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.servisesCard {
+    background: white;
+    width: 250px;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    transform-origin: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.servisesCard:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.servisesCard::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(to right, #83d386, #2ecc71);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.3s ease;
+}
+
+.servisesCard:hover::before {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+.servisesCard img {
+    margin-bottom: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.servisesCard:hover img {
+    transform: rotate(15deg) scale(1.1);
+}
+
+.servisesCard h3 {
+    font-family: 'Poppins', sans-serif;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.servisesCard:hover h3 {
+    color: rgb(7, 203, 7);
+}
+
+.servisesCard p {
+    font-family: 'Poppins', sans-serif;
+    color: #7f8c8d;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .allServisesCard {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .servisesCard {
+        width: 100%;
+        max-width: 350px;
+    }
+}

@@ -1,0 +1,136 @@
+
+.firstHeader {
+  background-color: black;
+  color: white;
+  display: flex;
+  gap: 20px;
+  font-size: 15px;
+  padding: 10px 0;
+  width: 100%;
+}
+.firstHeader i {
+  padding: 4.5px 0;
+  font-weight: bold;
+
+}
+
+.firstHeader p{
+    margin-left: -15px;
+}
+
+.icons {
+  margin-left: 300px;
+}
+
+.icons i {
+  margin-left: 10px;
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 50%;
+  border: 1px solid white;
+}
+.icons i:hover{
+  background-color: gray;
+  cursor: pointer;
+}
+
+.secondHeader {
+  background-image: url("./assets/img/bg-hero.jpg");
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.secondHeader .tourist {
+  color: #369e39;
+  font-weight: bold;
+  padding-left: 80px;
+  margin-top: -45px;
+}
+
+.background {
+  background-color: rgba(0, 0, 0, 0.396);
+  height: 100vh;
+}
+
+nav {
+  margin-left: 600px;
+  margin-top: -55px;
+}
+#nav {
+  color: white;
+  padding-left: 15px;
+  font-weight: bold;
+}
+#nav:hover {
+  border-bottom: 1px solid #369e39;
+  color: #369e39;
+}
+
+#imageIcon {
+  margin-top: -3px;
+  margin-left: 30px;
+}
+
+.background {
+  padding-top: 15px;
+}
+
+.background .enjoy {
+  color: white;
+  text-align: center;
+  margin-top: 150px;
+  font-weight: bold;
+  word-spacing: 2px;
+  font-size: 45px;
+  font-family: 'Nunito', sans-serif;
+}
+.relax {
+  color: white;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.search {
+  background-color: #369e39;
+  border: none;
+  border-radius: 10px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  margin-left: -75px;
+  transition: transform 0.3 ease;
+}
+.search:hover{
+  font-weight: 600;
+  color: white;
+  transform: scale(1.05);
+}
+.inpSearch {
+  border: none;
+  outline: none;
+  height: 50px;
+  width: 550px;
+  border-radius: 50px;
+  margin-left: 360px;
+  margin-top: 20px;
+}
+.headerFixed {
+  position: sticky;
+  top: 0px;
+  padding: 10px;
+  /* padding-bottom: 20px; */
+  
+}
+
+
+.scrollArrow{
+  position: fixed;
+  top: 90%;
+  left: 95%;
+  background-color: #369e39;
+  border: none;
+  width: 30px;
+  height: 30px;
+}
+
+

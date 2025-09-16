@@ -1,0 +1,103 @@
+.about{
+    margin-top: 200px;
+    margin-left: 40px;
+}
+.aboutImg{
+    width: 500px;
+    float: left;
+    margin-right: 20px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.685);
+    transition: transform 0.3 ease;
+}
+
+.aboutImg:hover {
+    transform: scale(1.03);
+}
+
+.p {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    color: green;
+    position: relative;
+    animation: shadow-pulse 1.5s infinite;
+    margin-bottom: 100px;
+    letter-spacing: 6px;
+  }
+  
+  @keyframes shadow-pulse {
+    0% {
+      text-shadow: 4px 4px 20px rgb(0, 255, 0);
+    }
+    50% {
+      text-shadow: 0 0 20px green;
+    }
+    100% {
+      text-shadow: 0 0 5px green;
+    }
+  }
+
+  .welcome{
+    font-weight: bold;
+    /* font-family: 'Nunito', sans-serif; */
+    margin-bottom: 50px;
+    padding-top: 30px;
+    
+  }
+
+  .welcome mark {
+    background-color: yellow;
+    border-radius: 10px;
+ 
+  }
+  .description mark {
+    background-color: green;
+    color: white;
+    border-radius: 6px;
+  }
+
+  .description{
+    font-family: 'Nunito', sans-serif;
+    line-height: 2;
+  }
+  
+  .read-more{
+    padding: 10px;
+    background: rgb(15, 148, 15);
+    color: white;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.3 ease;
+  }
+
+  .read-more:hover{
+    transform: scale(1.05);
+    font-weight: bold;
+  }
+  
+  .aboutSide{
+    background-color: rgb(222, 255, 220);
+    padding-bottom: 70px;
+    border-radius: 10px;
+    margin-left: 16px;
+
+  }
+
+
+
+
+  .about-section {
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.about-section.show {
+  opacity: 1;
+  transform: scale(1);
+}
+
+  
+  
